@@ -1,0 +1,13 @@
+WordCraft para tablet Android
+Copyright (c) 2026 gabrielleaal
+
+This repository's code is licensed under MIT OR Apache-2.0.
+
+The APK this project builds bundles WordCraft (https://github.com/storytold/wordcraft), its web
+build and its app icon (app/src/main/res/mipmap-*/ic_launcher.png, from WordCraft's
+assets/app-icon). WordCraft is Copyright (c) 2026 ArtCraft Team and the WordCraft contributors,
+licensed under MIT OR Apache-2.0. Its own NOTICE and ATTRIBUTION.md list the third-party code,
+fonts and assets it includes.
+
+This project is not affiliated with or endorsed by WordCraft or the ArtCraft Team, and it does not
+use the ArtCraft name, wordmark or logos.
